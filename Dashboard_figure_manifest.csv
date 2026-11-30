@@ -1,0 +1,75 @@
+Filename,Relative_path
+VitiPred_top20_expression_heatmap.png,results/ML_analysis/VitiPred_top20_expression_heatmap.png
+VitiPred_PPI_network.png,results/PPI_analysis/VitiPred_PPI_network.png
+VitiPred_candidate_PPI_network.png,results/candidate_PPI/VitiPred_candidate_PPI_network.png
+External_pathway_comparison.pdf,results/external_validation/GSE65127/GSEA_results/External_pathway_comparison.pdf
+External_pathway_comparison.png,results/external_validation/GSE65127/GSEA_results/External_pathway_comparison.png
+External_replication_forest_plot.pdf,results/external_validation/GSE65127/formal_replication/External_replication_forest_plot.pdf
+External_replication_forest_plot.png,results/external_validation/GSE65127/formal_replication/External_replication_forest_plot.png
+VitiPred_pathway_gene_network.png,results/functional_enrichment/VitiPred_pathway_gene_network.png
+Aerobic Electron Transport Chain (GO_0019646).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Aerobic Electron Transport Chain (GO_0019646).pdf
+Cellular Respiration (GO_0045333).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Cellular Respiration (GO_0045333).pdf
+Cytoplasmic Translation (GO_0002181).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Cytoplasmic Translation (GO_0002181).pdf
+Gene Expression (GO_0010467).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Gene Expression (GO_0010467).pdf
+Lytic Vacuole Organization (GO_0080171).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Lytic Vacuole Organization (GO_0080171).pdf
+Macromolecule Biosynthetic Process (GO_0009059).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Macromolecule Biosynthetic Process (GO_0009059).pdf
+Membrane Protein Proteolysis (GO_0033619).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Membrane Protein Proteolysis (GO_0033619).pdf
+Mitochondrial ATP Synthesis Coupled Electron Transport (GO_0042775).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Mitochondrial ATP Synthesis Coupled Electron Transport (GO_0042775).pdf
+Mitochondrial Gene Expression (GO_0140053).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Mitochondrial Gene Expression (GO_0140053).pdf
+Mitochondrial Translation (GO_0032543).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Mitochondrial Translation (GO_0032543).pdf
+Oxidative Phosphorylation (GO_0006119).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Oxidative Phosphorylation (GO_0006119).pdf
+"Positive Regulation of DNA Damage Response, Signal Transduction by P53 Class Mediator (GO_0043517).pdf","results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Positive Regulation of DNA Damage Response, Signal Transduction by P53 Class Mediator (GO_0043517).pdf"
+Positive Regulation of Signal Transduction by P53 Class Mediator (GO_1901798).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Positive Regulation of Signal Transduction by P53 Class Mediator (GO_1901798).pdf
+Proton Motive Force-Driven ATP Synthesis (GO_0015986).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Proton Motive Force-Driven ATP Synthesis (GO_0015986).pdf
+Proton Motive Force-Driven Mitochondrial ATP Synthesis (GO_0042776).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Proton Motive Force-Driven Mitochondrial ATP Synthesis (GO_0042776).pdf
+Ribonucleoprotein Complex Biogenesis (GO_0022613).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Ribonucleoprotein Complex Biogenesis (GO_0022613).pdf
+Ribosomal Large Subunit Biogenesis (GO_0042273).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Ribosomal Large Subunit Biogenesis (GO_0042273).pdf
+Ribosomal Small Subunit Biogenesis (GO_0042274).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Ribosomal Small Subunit Biogenesis (GO_0042274).pdf
+Ribosome Biogenesis (GO_0042254).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Ribosome Biogenesis (GO_0042254).pdf
+Translation (GO_0006412).pdf,results/paired_sensitivity/GSEA_results/GO_Biological_Process_2025/prerank/Translation (GO_0006412).pdf
+Adipogenesis.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Adipogenesis.pdf
+Apical Junction.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Apical Junction.pdf
+Cholesterol Homeostasis.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Cholesterol Homeostasis.pdf
+E2F Targets.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/E2F Targets.pdf
+Estrogen Response Early.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Estrogen Response Early.pdf
+Estrogen Response Late.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Estrogen Response Late.pdf
+G2-M Checkpoint.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/G2-M Checkpoint.pdf
+Hypoxia.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Hypoxia.pdf
+Myc Targets V1.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Myc Targets V1.pdf
+Myogenesis.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Myogenesis.pdf
+Notch Signaling.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Notch Signaling.pdf
+Oxidative Phosphorylation.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Oxidative Phosphorylation.pdf
+PI3K-AKT-mTOR  Signaling.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/PI3K-AKT-mTOR  Signaling.pdf
+TGF-beta Signaling.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/TGF-beta Signaling.pdf
+TNF-alpha Signaling via NF-kB.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/TNF-alpha Signaling via NF-kB.pdf
+UV Response Up.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/UV Response Up.pdf
+Wnt-beta Catenin Signaling.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Wnt-beta Catenin Signaling.pdf
+Xenobiotic Metabolism.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/Xenobiotic Metabolism.pdf
+heme Metabolism.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/heme Metabolism.pdf
+p53 Pathway.pdf,results/paired_sensitivity/GSEA_results/MSigDB_Hallmark_2020/prerank/p53 Pathway.pdf
+Candidate_heatmap_original_log2.pdf,results/skin_limma/publication_figures/Candidate_heatmap_original_log2.pdf
+Candidate_heatmap_original_log2.png,results/skin_limma/publication_figures/Candidate_heatmap_original_log2.png
+Candidate_heatmap_quantile_normalized.pdf,results/skin_limma/publication_figures/Candidate_heatmap_quantile_normalized.pdf
+Candidate_heatmap_quantile_normalized.png,results/skin_limma/publication_figures/Candidate_heatmap_quantile_normalized.png
+Candidate_patient_changes_Original.pdf,results/skin_limma/publication_figures/Candidate_patient_changes_Original.pdf
+Candidate_patient_changes_Original.png,results/skin_limma/publication_figures/Candidate_patient_changes_Original.png
+Candidate_patient_changes_QN.pdf,results/skin_limma/publication_figures/Candidate_patient_changes_QN.pdf
+Candidate_patient_changes_QN.png,results/skin_limma/publication_figures/Candidate_patient_changes_QN.png
+VitiPred_preprocessing_agreement.pdf,results/skin_limma/publication_figures/VitiPred_preprocessing_agreement.pdf
+VitiPred_preprocessing_agreement.png,results/skin_limma/publication_figures/VitiPred_preprocessing_agreement.png
+VitiPred_volcano_comparison.pdf,results/skin_limma/publication_figures/VitiPred_volcano_comparison.pdf
+VitiPred_volcano_comparison.png,results/skin_limma/publication_figures/VitiPred_volcano_comparison.png
+VitiPred_Hallmark_NES_agreement.pdf,results/skin_limma/updated_enrichment/GSEA_results/publication_figures/VitiPred_Hallmark_NES_agreement.pdf
+VitiPred_Hallmark_NES_agreement.png,results/skin_limma/updated_enrichment/GSEA_results/publication_figures/VitiPred_Hallmark_NES_agreement.png
+VitiPred_Hallmark_dotplot.pdf,results/skin_limma/updated_enrichment/GSEA_results/publication_figures/VitiPred_Hallmark_dotplot.pdf
+VitiPred_Hallmark_dotplot.png,results/skin_limma/updated_enrichment/GSEA_results/publication_figures/VitiPred_Hallmark_dotplot.png
+PCA_after_normalization.png,results/skin_preprocessing/PCA_after_normalization.png
+PCA_before_normalization.png,results/skin_preprocessing/PCA_before_normalization.png
+Cross_cohort_score_shift.pdf,results/updated_ML/explainable_AI/Cross_cohort_score_shift.pdf
+Cross_cohort_score_shift.png,results/updated_ML/explainable_AI/Cross_cohort_score_shift.png
+External_patient_ranking.pdf,results/updated_ML/explainable_AI/External_patient_ranking.pdf
+External_patient_ranking.png,results/updated_ML/explainable_AI/External_patient_ranking.png
+Pathway_feature_importance.pdf,results/updated_ML/explainable_AI/Pathway_feature_importance.pdf
+Pathway_feature_importance.png,results/updated_ML/explainable_AI/Pathway_feature_importance.png
+VitiPred_cross_tissue_expression.pdf,results/updated_cross_tissue/VitiPred_cross_tissue_expression.pdf
+VitiPred_cross_tissue_expression.png,results/updated_cross_tissue/VitiPred_cross_tissue_expression.png

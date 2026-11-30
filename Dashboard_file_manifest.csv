@@ -1,0 +1,24 @@
+Module,Available,Size_KB,Relative_path
+Skin limma,True,0.22,skin_limma/VitiPred_skin_limma_summary.csv
+Skin candidate genes,True,0.51,skin_limma/candidate_genes/Six_gene_evidence_summary.csv
+Genome-wide ORA,True,154.95,skin_limma/updated_enrichment/ORA_results/VitiPred_genomewide_ORA.csv
+Skin Hallmark GSEA,True,40.6,skin_limma/updated_enrichment/GSEA_results/Hallmark_method_comparison.csv
+Blood limma,True,0.24,blood_limma/Blood_limma_summary.csv
+Cross-tissue genes,True,1.33,updated_cross_tissue/VitiPred_updated_cross_tissue_evidence.csv
+Cross-tissue pathways,True,43.19,updated_cross_tissue/VitiPred_cross_tissue_Hallmark.csv
+External limma,True,0.21,external_validation/GSE65127/External_limma_summary.csv
+External gene replication,True,1.52,external_validation/GSE65127/formal_replication/Formal_gene_level_replication.csv
+External pathway replication,True,56.85,external_validation/GSE65127/GSEA_results/Discovery_external_pathway_comparison.csv
+Common gene GSEA,True,9.06,common_gene_sensitivity/Common_universe_pathway_comparison.csv
+CAMERA,True,6.29,camera_pathway_analysis/CAMERA_pathway_comparison.csv
+ML internal performance,True,3.51,updated_ML/model_evaluation/CV_performance_summary.csv
+ML external performance,True,1.05,updated_ML/model_evaluation/External_performance.csv
+ML generalization,True,4.47,updated_ML/model_evaluation/Internal_external_comparison.csv
+ML predictions,True,15.85,updated_ML/model_evaluation/External_predictions.csv
+Pathway coefficients,True,0.34,updated_ML/explainable_AI/Pathway_model_coefficients.csv
+Local explanations,True,3.22,updated_ML/explainable_AI/External_local_explanations.csv
+Performance uncertainty,True,0.1,updated_ML/explainable_AI/External_performance_uncertainty.csv
+Decision score distribution,True,0.5,updated_ML/explainable_AI/Decision_score_distribution.csv
+Feature stability,True,1.25,updated_ML/explainable_AI/Genomewide_feature_stability.csv
+Portable research model,True,24.05,updated_ML/explainable_AI/VitiPred_pathway_model.joblib
+PPI network,True,1.0,candidate_PPI/VitiPred_candidate_PPI_centrality.csv
