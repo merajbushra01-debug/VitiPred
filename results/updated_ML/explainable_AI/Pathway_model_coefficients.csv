@@ -1,0 +1,5 @@
+Pathway,Coefficient,Absolute_importance,Model_direction
+Apical Junction,-1.8032977011297693,1.8032977011297693,Lower lesion score
+E2F Targets,1.0471050376261029,1.0471050376261029,Higher lesion score
+G2-M Checkpoint,0.5174605454184432,0.5174605454184432,Higher lesion score
+Myc Targets V1,0.22561530860744033,0.22561530860744033,Higher lesion score

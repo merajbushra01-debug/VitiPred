@@ -1,0 +1,8 @@
+Metric,Value
+Tested probes,12625.0
+Nominal p-value below 0.05,564.0
+FDR significant probes,0.0
+Significant upregulated probes,0.0
+Significant downregulated probes,0.0
+Significant large-effect probes,0.0
+Minimum adjusted p-value,0.557821526870731

@@ -1,0 +1,3 @@
+Metric,Estimate,CI95_lower,CI95_upper
+External ROC-AUC,0.82,0.63,0.96
+Within-patient ranking,0.8,0.5,1.0

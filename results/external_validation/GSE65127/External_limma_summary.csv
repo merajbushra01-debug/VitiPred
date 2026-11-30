@@ -1,0 +1,7 @@
+Metric,Value
+Tested probe sets,54613.0
+FDR significant probes,230.0
+Upregulated significant probes,20.0
+Downregulated significant probes,210.0
+Significant large-effect probes,94.0
+Minimum FDR,1.23852703161466e-05

@@ -1,0 +1,3 @@
+Analysis,Total_probes,FDR_significant,Upregulated,Downregulated,FDR_and_abs_logFC_ge_1,Minimum_FDR
+Quantile_normalized,48803,11214,5172,6042,959,1.7860759560572002e-10
+Original_log2,48803,9955,3131,6824,1076,2.61329988074045e-07

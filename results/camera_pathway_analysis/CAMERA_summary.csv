@@ -1,0 +1,5 @@
+Method,Genes,Samples,Pathways_tested,Significant_pathways
+Skin_QN,7320,30,50,0
+Skin_Original,7320,30,50,0
+Blood,7320,14,50,0
+External,7320,20,50,0

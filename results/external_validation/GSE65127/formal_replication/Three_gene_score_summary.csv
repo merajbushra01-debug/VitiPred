@@ -1,0 +1,2 @@
+Signature,Patient_pairs,Mean_score_change,Median_score_change,CI95_lower,CI95_upper,Positive_patients,Negative_patients,P_value
+CXCL10_CXCL9_STAT1,10,-0.06044500000000001,0.04785000000000021,-1.0772122331521463,0.9563222331521463,7,3,0.8959814663172837

@@ -1,0 +1,7 @@
+Gene,Entrez_Gene_ID,Blood_verified_probes,Blood_positive_probes,Blood_negative_probes,Blood_median_logFC,Blood_median_t,Blood_minimum_FDR,Blood_significant_probes,Blood_direction,Skin_verified_probes,Skin_median_logFC_QN,Skin_median_logFC_Original,Skin_supported_probes,Skin_direction_QN,Skin_positive_patients_QN,Skin_positive_patients_Original,Cross_tissue_evidence,Independent_validation
+CXCL10,3627,1,1,0,0.10504,1.21596953202642,0.557821526870731,0,Higher,1,2.73337895812292,2.6666558806499,1,Higher,15,15,Directional agreement only,False
+CXCL9,4283,1,1,0,0.094862083333333,1.34939683669527,0.557821526870731,0,Higher,1,1.90713448812166,1.93052074697332,1,Higher,15,15,Directional agreement only,False
+GZMB,3002,1,1,0,0.704535,1.21731442111759,0.557821526870731,0,Higher,1,0.526800446620352,0.568125725309843,1,Higher,14,12,Directional agreement only,False
+IFNG,3458,3,3,0,0.11264125,1.72750693620875,0.557821526870731,0,Higher,1,0.266181961379213,0.304724124359559,1,Higher,12,11,Directional agreement only,False
+IL15,3600,2,1,1,-0.047385416666666645,0.14341844921921104,0.586971276833979,0,Mixed,4,0.06712768648150536,0.037763355076137796,0,Higher,11,7,Insufficient skin support,False
+STAT1,6772,4,0,4,-0.8433118750000005,-2.4092848539099148,0.557821526870731,0,Lower,3,0.9235963855288,0.780248509123185,3,Higher,13,12,Discordant expression direction,False
