@@ -1558,7 +1558,7 @@ elif page == "Reports & Methodology":
 
     st.subheader("Academic project")
 
-    st.write("Mohd Ubaidullah")
+    st.write("Bushra")
 
     st.write(
         "M.Sc. Computational & Systems Biology "
